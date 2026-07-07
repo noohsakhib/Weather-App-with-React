@@ -8,7 +8,7 @@ function Current() {
 
    useEffect(() => {
 
-    axios.get(`http://api.weatherapi.com/v1/current.json?key= 4efb7f4325a54450b3694453213006&q=${localStorage.getItem("location")}&aqi=no`).then((Response)=>{
+    axios.get(`https://api.weatherapi.com/v1/current.json?key=4efb7f4325a54450b3694453213006&q=${localStorage.getItem("location")}&aqi=no`).then((Response)=>{
         setCurrent(Response.data.current)
         setLocation(Response.data.location)
         
